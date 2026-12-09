@@ -126,7 +126,7 @@ html.lenis,html.lenis body{height:auto}
 </style>
 <nav class="nav" id="nav"><div class="wrap glass">
  <a class="logo" href="#top">ISKAKBEK<b>.</b>DEV</a>
- <div class="links"><a href="#about">Обо мне</a><a href="#projects">Проекты</a><a href="#contact" style="color:var(--cy)">Контакты</a></div>
+ <div class="links"><a href="#about">Обо мне</a><a href="#projects">Проекты</a></div>
 </div></nav>
 
 <style>
@@ -153,7 +153,6 @@ html.lenis,html.lenis body{height:auto}
   <p class="role">Web &amp; Mobile разработчик<br>PHP · Go · Flutter</p>
   <h1>Искакбек Турдумамбетов</h1>
   <p class="lead">Разрабатываю веб-сервисы и мобильные приложения. Работаю PHP-разработчиком, в свободное время делаю свои проекты. Бишкек, Кыргызстан.</p>
-  <div class="btns"><a class="btn p" href="#projects">Смотреть проекты</a><a class="btn" href="#contact">Контакты</a></div>
  </div>
  <div class="dash" aria-label="Стеклянные панели с примерами интерфейсов">
   <svg class="float" style="right:46%;top:-24px;width:56px;animation-delay:-2s" aria-hidden="true"><use href="#tri"/></svg>
@@ -180,14 +179,7 @@ html.lenis,html.lenis body{height:auto}
 @media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
 @media(max-width:420px){.skills{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
-<section class="band" style="padding-top:0"><div class="wrap">
- <div class="stats">
-  <div class="glass stat"><b data-n="3">0</b><span>своих проекта в портфолио</span></div>
-  <div class="glass stat"><b data-n="500" data-p="~">0</b><span>билетов за один онлайн-концерт</span></div>
-  <div class="glass stat"><b data-n="20000">0</b><span>зрителей одновременно: расчёт нового бэкенда StreamKey</span></div>
-  <div class="glass stat"><b data-n="5">0</b><span>лет в IT, с 2021 года</span></div>
- </div>
-</div></section>
+
 <div class="marq" aria-hidden="true"><div><span>PHP</span><span>Go</span><span>React</span><span>Next.js</span><span>Flutter</span><span>Android</span><span>PostgreSQL</span><span>MySQL</span><span>Redis</span><span>Firebase</span><span>Docker</span><span>Linux</span><span>Vercel</span><span>Telegram-боты</span><span>PHP</span><span>Go</span><span>React</span><span>Next.js</span><span>Flutter</span><span>Android</span><span>PostgreSQL</span><span>MySQL</span><span>Redis</span><span>Firebase</span><span>Docker</span><span>Linux</span><span>Vercel</span><span>Telegram-боты</span></div></div>
 <section class="band about" id="about"><div class="wrap">
  <div class="glass">
@@ -272,13 +264,7 @@ html.lenis,html.lenis body{height:auto}
 footer{padding:22px max(5vw,16px) 34px;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--edge);padding-top:18px}
 </style>
-<section class="band cta" id="contact"><div class="wrap glass">
- <svg class="float" style="left:-26px;bottom:-26px;width:64px" aria-hidden="true"><use href="#cube"/></svg>
- <h2>Контакты</h2>
- <p class="lead">Буду рад знакомству с разработчиками и командами.</p>
- <div class="btns"><a class="btn p" href="https://wa.me/996708207734" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="#projects">Проекты</a></div>
- <p class="lead" style="margin-top:16px">WhatsApp: <b style="color:var(--ink);white-space:nowrap">+996 708 207 734</b></p>
-</div></section>
+
 <footer><div class="wrap"><span>© 2026 Искакбек Турдумамбетов</span><span>Бишкек · веб и мобильная разработка</span></div></footer>
 
 <script>
@@ -441,7 +427,6 @@ if(G){
   gsap.to(f,{yPercent:-120-(i%3)*60,ease:"none",scrollTrigger:{trigger:f.parentElement,start:"top bottom",end:"bottom top",scrub:true}})});
 
  /* stats */
- T(".stat",{y:50,scale:.9,stagger:.12,onStart:()=>$(".stat [data-n]").forEach(count)},".stats");
 
  /* marquee driven by scroll velocity */
  const mq=document.querySelector(".marq div");
@@ -477,7 +462,6 @@ if(G){
   gsap.from(".stp",{y:40,opacity:0,stagger:.15,duration:.8,ease:"back.out(1.6)",clearProps:"transform,opacity",scrollTrigger:{trigger:ln,start:"top 82%"}});}
 
  /* CTA */
- T(".cta .wrap",{scale:.88,y:40,duration:1.2});
 
  /* hover lift */
  if(matchMedia("(hover:hover)").matches){
